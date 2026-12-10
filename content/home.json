@@ -34,6 +34,25 @@
       "link": "https://nina-home.netlify.app/cama"
     },
     {
+      "type": "banners-grid",
+      "banners": [
+        {
+          "img": "/img/uploads/3-68f568bde674a1.jpg"
+        },
+        {
+          "img": "/img/uploads/banner-peonia-coco-6aa7448d0765b1.png"
+        }
+      ]
+    },
+    {
+      "type": "collection-shelf",
+      "shuffle": false,
+      "limit": 12,
+      "page": 1,
+      "collection_id": "6b1b0a76568e833125703dd1:categories:Fronha:/cama/fronha/",
+      "sort": "sales"
+    },
+    {
       "type": "info-bar",
       "enabled": true
     }
