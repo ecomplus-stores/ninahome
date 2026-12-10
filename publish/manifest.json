@@ -1,0 +1,37 @@
+{
+  "icons": [
+    {
+      "src": "/icon_512x512.1672fadc7eb53c81ed490b1cd694fc3f.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_384x384.8c79681d66bf4964628471f40445f165.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_192x192.a2c83df0c98df16387350e913f96cf39.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_128x128.607480fcf626fb923f01f4baa605f5f6.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_96x96.92d713231a6013516dcf449ff0cfc6f7.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ],
+  "name": "Nina Home",
+  "short_name": "Nina Home ",
+  "orientation": "portrait",
+  "display": "standalone",
+  "start_url": ".",
+  "description": "Nina Home é referência em enxoval de cama, mesa, banho e decoração com fabricação própria e acabamento artesanal. Trabalhamos com matérias-primas nobres, como Percal 100% Algodão 400 Fios, Algodão Egípcio e tricot, oferecendo desde capas de edredom, fronhas bordadas, sobrelençóis, saias de cama e cabeceiras até peças personalizadas e sob medida. Conforto, durabilidade e elegância atemporal para transformar o seu lar.",
+  "background_color": "#ffffff",
+  "theme_color": "#222831"
+}
